@@ -9,6 +9,16 @@ The robotic arm is powered by an **STM32F103C8T6 microcontroller** and equipped 
 
 The project focuses on applying robotics and mechatronics concepts to develop a system capable of controlled joint movement, position-based motion, and interactive simulation.
 
+## Project Status
+
+This project is **under active development** as part of the
+**RobotyLAB Community – Cohort 2**. Some features are still being built and tested.
+
+## Found a Bug or Have an Idea?
+
+If you run into any issues or have suggestions, please open an
+[Issue](https://github.com/Robotylab-Community/timsah-robotic-arm/issues).
+We'd love your feedback! 
 ## 2. System Specifications
 
 | Parameter | Description |
