@@ -202,5 +202,6 @@ Special thanks to the original mechanical design creator, **Fabrizio (FABRI_CREA
 **Field:** Mechatronics Engineering
 
 **Focus Areas:** Robotics, Kinematics, Embedded Systems, Electronics & Software Development.
-
+## 12. License
+The mechanical design is © Fabrizio (FABRI_CREATOR) and is not included in this repository. Only our code and documentation are licensed under Apache 2.0.
 #Robotics #MechatronicsEngineering #STM32 #RoboticArm #Kinematics #EmbeddedSystems
