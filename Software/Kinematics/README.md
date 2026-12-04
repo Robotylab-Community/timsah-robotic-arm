@@ -21,3 +21,5 @@ This directory will include:
 - DH parameter documentation.
 - Forward and Inverse Kinematics code.
 - Simulation files and related documentation.
+- ---
+Kinematics documentation maintained by DaliaMTX.
