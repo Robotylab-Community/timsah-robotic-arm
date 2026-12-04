@@ -161,14 +161,12 @@ timsah-robotic-arm/
 │
 ├── Hardware/
 │   ├── Mechanical/
-│   ├── Electronics/
-│   └── Components_Datasheets/
+│   └── Electronics/
 │
 ├── Software/
-│   ├── Embedded_STM32/
-│   ├── Python_GUI/
 │   ├── Kinematics/
-│   └── Simulation/
+│   ├── Embedded_STM32/
+│   └── Python_GUI/
 │
 ├── Documentation/
 │
