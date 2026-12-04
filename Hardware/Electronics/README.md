@@ -19,7 +19,7 @@ This directory contains the electronic connections, wiring documentation, and ha
 
 ## Documentation
 
-Wiring diagrams, connection details, and relevant hardware documentation will be added here.
+Wiring diagrams, connection details, and relevant hardware documentation are documented in this directory.
 
 ## Electronics Wiring Diagram
 
