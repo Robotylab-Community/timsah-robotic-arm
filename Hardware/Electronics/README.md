@@ -20,3 +20,9 @@ This directory contains the electronic connections, wiring documentation, and ha
 ## Documentation
 
 Wiring diagrams, connection details, and relevant hardware documentation will be added here.
+
+## Electronics Wiring Diagram
+
+The diagram shows the electrical connections between the STM32F103C8T6, PCA9685 servo driver, servo motors, and power supply.
+
+![STM32 Wiring Diagram](STM32%20Wiring%20Diagram.jpeg)
